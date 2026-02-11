@@ -1,0 +1,32 @@
+{
+  "$schema": "../_schema/skill-metadata.schema.json",
+  "id": "tensor-abuse",
+  "name": "TensorAbuse",
+  "version": "0.0.1",
+  "category": "supply-chain",
+  "tags": [
+    "supply-chain",
+    "security"
+  ],
+  "description": "Model supply chain attacks using TensorFlow API abuse",
+  "author": "Security Skills Team",
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/ZJU-SEC/TensorAbuse",
+    "homepage": "https://example.com"
+  },
+  "difficulty": 4,
+  "platforms": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "dependencies": {
+    "system": [],
+    "python": [],
+    "tools": []
+  },
+  "created_at": "2026-02-11",
+  "updated_at": "2026-02-11"
+}

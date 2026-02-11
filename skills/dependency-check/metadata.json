@@ -1,0 +1,32 @@
+{
+  "$schema": "../_schema/skill-metadata.schema.json",
+  "id": "dependency-check",
+  "name": "OWASP Dependency-Check",
+  "version": "0.0.1",
+  "category": "sca-sbom",
+  "tags": [
+    "sca-sbom",
+    "security"
+  ],
+  "description": "Software composition analysis tool for detecting known vulnerabilities",
+  "author": "Security Skills Team",
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/dependency-check/DependencyCheck",
+    "homepage": "https://example.com"
+  },
+  "difficulty": 2,
+  "platforms": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "dependencies": {
+    "system": [],
+    "python": [],
+    "tools": []
+  },
+  "created_at": "2026-02-11",
+  "updated_at": "2026-02-11"
+}

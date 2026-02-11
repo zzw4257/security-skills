@@ -1,0 +1,1053 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-02-11T09:58:55Z",
+  "total_skills": 32,
+  "categories": {
+    "prompt-injection": 3,
+    "agent-security": 2,
+    "backdoor-security": 2,
+    "serving-security": 1,
+    "watermark": 1,
+    "iac-security": 1,
+    "sast": 2,
+    "sca-sbom": 3,
+    "runtime-security": 1,
+    "firmware": 1,
+    "auto-patch": 1,
+    "container-k8s": 2,
+    "secrets": 1,
+    "content-safety": 1,
+    "mcp-security": 1,
+    "pentest": 1,
+    "waf": 1,
+    "dast": 5,
+    "supply-chain": 1,
+    "vuln-detection": 1
+  },
+  "skills": [
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "adaptive-attack-agent",
+      "name": "AdaptiveAttackAgent",
+      "version": "0.0.1",
+      "category": "prompt-injection",
+      "tags": [
+        "prompt-injection",
+        "security"
+      ],
+      "description": "Adaptive attacks against indirect prompt injection defenses",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/uiuc-kang-lab/AdaptiveAttackAgent",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 3,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "agent-fuzz",
+      "name": "AgentFuzz",
+      "version": "0.0.1",
+      "category": "agent-security",
+      "tags": [
+        "agent-security",
+        "security"
+      ],
+      "description": "Automatic detection of taint-style vulnerabilities in LLM-based agents",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/LFYSec/AgentFuzz",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 4,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "bait",
+      "name": "BAIT",
+      "version": "0.0.1",
+      "category": "backdoor-security",
+      "tags": [
+        "backdoor-security",
+        "security"
+      ],
+      "description": "LLM backdoor scanning by inverting attack target",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/SolidShen/BAIT",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 3,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "cache-me-catch-you",
+      "name": "Cache Me Catch You",
+      "version": "0.0.1",
+      "category": "serving-security",
+      "tags": [
+        "serving-security",
+        "security"
+      ],
+      "description": "Cache-related security threats in LLM serving frameworks",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/LIANGDEHWU/cachemeifyoucan",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 4,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "char-removal-wm",
+      "name": "Character Removal for Watermark",
+      "version": "0.0.1",
+      "category": "watermark",
+      "tags": [
+        "watermark",
+        "security"
+      ],
+      "description": "Character-level perturbations to disrupt LLM watermarks",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/plll4zzx/CharacterRemoval4WM",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 3,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "checkov",
+      "name": "Checkov",
+      "version": "0.0.1",
+      "category": "iac-security",
+      "tags": [
+        "iac-security",
+        "security"
+      ],
+      "description": "Static code analysis for infrastructure-as-code",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/bridgecrewio/checkov",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 2,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "chord",
+      "name": "Chord",
+      "version": "0.0.1",
+      "category": "agent-security",
+      "tags": [
+        "agent-security",
+        "security"
+      ],
+      "description": "Cross-tool harvesting and polluting scanner for multi-tool LLM agents",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/systemsecurity-uiuc/Chord",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 4,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "codeql",
+      "name": "CodeQL",
+      "version": "0.0.1",
+      "category": "sast",
+      "tags": [
+        "sast",
+        "security"
+      ],
+      "description": "Semantic code analysis engine for finding vulnerabilities",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/github/codeql",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 3,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "dependency-check",
+      "name": "OWASP Dependency-Check",
+      "version": "0.0.1",
+      "category": "sca-sbom",
+      "tags": [
+        "sca-sbom",
+        "security"
+      ],
+      "description": "Software composition analysis tool for detecting known vulnerabilities",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/dependency-check/DependencyCheck",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 2,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "embedx",
+      "name": "EmbedX",
+      "version": "0.0.1",
+      "category": "backdoor-security",
+      "tags": [
+        "backdoor-security",
+        "security"
+      ],
+      "description": "Embedding-based cross-trigger backdoor attack against LLMs",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/lunan0320/EmbedX",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 4,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "falco",
+      "name": "Falco",
+      "version": "0.0.1",
+      "category": "runtime-security",
+      "tags": [
+        "runtime-security",
+        "security"
+      ],
+      "description": "Cloud-native runtime security and threat detection",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/falcosecurity/falco",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 3,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "firm-agent",
+      "name": "FirmAgent",
+      "version": "0.0.1",
+      "category": "firmware",
+      "tags": [
+        "firmware",
+        "security"
+      ],
+      "description": "Leveraging fuzzing to assist LLM agents with IoT firmware vulnerability discovery",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/LeeHun9/FirmAgent",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 5,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "fuzzing-brain",
+      "name": "Fuzzing Brain",
+      "version": "0.0.1",
+      "category": "auto-patch",
+      "tags": [
+        "auto-patch",
+        "security"
+      ],
+      "description": "LLM-powered system for automated vulnerability detection and patching",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/o2lab/afc-crs-all-you-need-is-a-fuzzing-brain",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 5,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "gatekeeper",
+      "name": "OPA Gatekeeper",
+      "version": "0.0.1",
+      "category": "container-k8s",
+      "tags": [
+        "container-k8s",
+        "security"
+      ],
+      "description": "Kubernetes admission controller for policy enforcement",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/open-policy-agent/gatekeeper",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 3,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "gitleaks",
+      "name": "Gitleaks",
+      "version": "0.0.1",
+      "category": "secrets",
+      "tags": [
+        "secrets",
+        "security"
+      ],
+      "description": "Detect and prevent hardcoded secrets in git repos",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/gitleaks/gitleaks",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 2,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "jail-fuzzer",
+      "name": "JailFuzzer",
+      "version": "0.0.1",
+      "category": "content-safety",
+      "tags": [
+        "content-safety",
+        "security"
+      ],
+      "description": "Organized fuzzing for jailbreaking text-to-image models with LLM-based agents",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/YingkaiD/JailFuzzer",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 4,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "kube-bench",
+      "name": "kube-bench",
+      "version": "0.0.1",
+      "category": "container-k8s",
+      "tags": [
+        "container-k8s",
+        "security"
+      ],
+      "description": "Check Kubernetes clusters against CIS Kubernetes Benchmark",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/aquasecurity/kube-bench",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 2,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "mcptox",
+      "name": "MCPTox",
+      "version": "0.0.1",
+      "category": "mcp-security",
+      "tags": [
+        "mcp-security",
+        "security"
+      ],
+      "description": "Benchmark for tool poisoning attacks on MCP servers",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/zhiqiangwang4/MCPTox-Benchmark",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 3,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "metasploit",
+      "name": "Metasploit Framework",
+      "version": "0.0.1",
+      "category": "pentest",
+      "tags": [
+        "pentest",
+        "security"
+      ],
+      "description": "Penetration testing framework (authorized use only)",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/rapid7/metasploit-framework",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 4,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "modsecurity",
+      "name": "ModSecurity",
+      "version": "0.0.1",
+      "category": "waf",
+      "tags": [
+        "waf",
+        "security"
+      ],
+      "description": "Open-source web application firewall engine",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/owasp-modsecurity/ModSecurity",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 3,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "nikto",
+      "name": "Nikto",
+      "version": "0.0.1",
+      "category": "dast",
+      "tags": [
+        "dast",
+        "security"
+      ],
+      "description": "Web server scanner for dangerous files and misconfigurations",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/sullo/nikto",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 2,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "nuclei-templates",
+      "name": "Nuclei Templates",
+      "version": "0.0.1",
+      "category": "dast",
+      "tags": [
+        "dast",
+        "security"
+      ],
+      "description": "Community-curated vulnerability templates for Nuclei",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/projectdiscovery/nuclei-templates",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 1,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "nuclei",
+      "name": "Nuclei",
+      "version": "0.0.1",
+      "category": "dast",
+      "tags": [
+        "dast",
+        "security"
+      ],
+      "description": "Fast template-based vulnerability scanner",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/projectdiscovery/nuclei",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 2,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "obli-injection",
+      "name": "ObliInjection",
+      "version": "0.0.1",
+      "category": "prompt-injection",
+      "tags": [
+        "prompt-injection",
+        "security"
+      ],
+      "description": "Order-oblivious prompt injection attack to LLM agents",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/ReachalWang/ObliInjection",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 3,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "openvas",
+      "name": "OpenVAS Scanner",
+      "version": "0.0.1",
+      "category": "dast",
+      "tags": [
+        "dast",
+        "security"
+      ],
+      "description": "Full-featured vulnerability scanner engine",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/greenbone/openvas-scanner",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 4,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "semgrep",
+      "name": "Semgrep",
+      "version": "0.0.1",
+      "category": "sast",
+      "tags": [
+        "sast",
+        "security"
+      ],
+      "description": "Lightweight static analysis with custom rules",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/semgrep/semgrep",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 2,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "struq",
+      "name": "StruQ",
+      "version": "0.0.1",
+      "category": "prompt-injection",
+      "tags": [
+        "prompt-injection",
+        "security"
+      ],
+      "description": "Defending against prompt injection with structured queries",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/Sizhe-Chen/StruQ",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 4,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "syft",
+      "name": "Syft",
+      "version": "0.0.1",
+      "category": "sca-sbom",
+      "tags": [
+        "sca-sbom",
+        "security"
+      ],
+      "description": "Generate SBOM from container images and filesystems",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/anchore/syft",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 2,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "tensor-abuse",
+      "name": "TensorAbuse",
+      "version": "0.0.1",
+      "category": "supply-chain",
+      "tags": [
+        "supply-chain",
+        "security"
+      ],
+      "description": "Model supply chain attacks using TensorFlow API abuse",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/ZJU-SEC/TensorAbuse",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 4,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "trivy",
+      "name": "Trivy",
+      "version": "0.0.1",
+      "category": "sca-sbom",
+      "tags": [
+        "sca-sbom",
+        "security"
+      ],
+      "description": "Comprehensive scanner for vulnerabilities, misconfigurations, secrets, and SBOM",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/aquasecurity/trivy",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 2,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "vuln-llm-r",
+      "name": "VulnLLM-R",
+      "version": "0.0.1",
+      "category": "vuln-detection",
+      "tags": [
+        "vuln-detection",
+        "security"
+      ],
+      "description": "Specialized reasoning LLM with agent scaffold for vulnerability detection",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/ucsb-mlsec/VulnLLM-R",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 4,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    },
+    {
+      "$schema": "../_schema/skill-metadata.schema.json",
+      "id": "zap",
+      "name": "OWASP ZAP",
+      "version": "0.0.1",
+      "category": "dast",
+      "tags": [
+        "dast",
+        "security"
+      ],
+      "description": "Web application security scanner with proxy and active/passive scanning",
+      "author": "Security Skills Team",
+      "license": "MIT",
+      "upstream": {
+        "repo": "https://github.com/zaproxy/zaproxy",
+        "homepage": "https://example.com"
+      },
+      "difficulty": 3,
+      "platforms": [
+        "claude-code",
+        "codex",
+        "antigravity",
+        "opencode"
+      ],
+      "dependencies": {
+        "system": [],
+        "python": [],
+        "tools": []
+      },
+      "created_at": "2026-02-11",
+      "updated_at": "2026-02-11"
+    }
+  ]
+}

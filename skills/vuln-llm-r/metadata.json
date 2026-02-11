@@ -1,0 +1,32 @@
+{
+  "$schema": "../_schema/skill-metadata.schema.json",
+  "id": "vuln-llm-r",
+  "name": "VulnLLM-R",
+  "version": "0.0.1",
+  "category": "vuln-detection",
+  "tags": [
+    "vuln-detection",
+    "security"
+  ],
+  "description": "Specialized reasoning LLM with agent scaffold for vulnerability detection",
+  "author": "Security Skills Team",
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/ucsb-mlsec/VulnLLM-R",
+    "homepage": "https://example.com"
+  },
+  "difficulty": 4,
+  "platforms": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "dependencies": {
+    "system": [],
+    "python": [],
+    "tools": []
+  },
+  "created_at": "2026-02-11",
+  "updated_at": "2026-02-11"
+}

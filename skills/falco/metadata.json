@@ -1,0 +1,32 @@
+{
+  "$schema": "../_schema/skill-metadata.schema.json",
+  "id": "falco",
+  "name": "Falco",
+  "version": "0.0.1",
+  "category": "runtime-security",
+  "tags": [
+    "runtime-security",
+    "security"
+  ],
+  "description": "Cloud-native runtime security and threat detection",
+  "author": "Security Skills Team",
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/falcosecurity/falco",
+    "homepage": "https://example.com"
+  },
+  "difficulty": 3,
+  "platforms": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "dependencies": {
+    "system": [],
+    "python": [],
+    "tools": []
+  },
+  "created_at": "2026-02-11",
+  "updated_at": "2026-02-11"
+}

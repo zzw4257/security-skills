@@ -1,0 +1,32 @@
+{
+  "$schema": "../_schema/skill-metadata.schema.json",
+  "id": "char-removal-wm",
+  "name": "Character Removal for Watermark",
+  "version": "0.0.1",
+  "category": "watermark",
+  "tags": [
+    "watermark",
+    "security"
+  ],
+  "description": "Character-level perturbations to disrupt LLM watermarks",
+  "author": "Security Skills Team",
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/plll4zzx/CharacterRemoval4WM",
+    "homepage": "https://example.com"
+  },
+  "difficulty": 3,
+  "platforms": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "dependencies": {
+    "system": [],
+    "python": [],
+    "tools": []
+  },
+  "created_at": "2026-02-11",
+  "updated_at": "2026-02-11"
+}

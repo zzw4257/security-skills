@@ -1,0 +1,32 @@
+{
+  "$schema": "../_schema/skill-metadata.schema.json",
+  "id": "embedx",
+  "name": "EmbedX",
+  "version": "0.0.1",
+  "category": "backdoor-security",
+  "tags": [
+    "backdoor-security",
+    "security"
+  ],
+  "description": "Embedding-based cross-trigger backdoor attack against LLMs",
+  "author": "Security Skills Team",
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/lunan0320/EmbedX",
+    "homepage": "https://example.com"
+  },
+  "difficulty": 4,
+  "platforms": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "dependencies": {
+    "system": [],
+    "python": [],
+    "tools": []
+  },
+  "created_at": "2026-02-11",
+  "updated_at": "2026-02-11"
+}

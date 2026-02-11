@@ -1,0 +1,32 @@
+{
+  "$schema": "../_schema/skill-metadata.schema.json",
+  "id": "gatekeeper",
+  "name": "OPA Gatekeeper",
+  "version": "0.0.1",
+  "category": "container-k8s",
+  "tags": [
+    "container-k8s",
+    "security"
+  ],
+  "description": "Kubernetes admission controller for policy enforcement",
+  "author": "Security Skills Team",
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/open-policy-agent/gatekeeper",
+    "homepage": "https://example.com"
+  },
+  "difficulty": 3,
+  "platforms": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "dependencies": {
+    "system": [],
+    "python": [],
+    "tools": []
+  },
+  "created_at": "2026-02-11",
+  "updated_at": "2026-02-11"
+}

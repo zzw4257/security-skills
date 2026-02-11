@@ -1,0 +1,32 @@
+{
+  "$schema": "../_schema/skill-metadata.schema.json",
+  "id": "bait",
+  "name": "BAIT",
+  "version": "0.0.1",
+  "category": "backdoor-security",
+  "tags": [
+    "backdoor-security",
+    "security"
+  ],
+  "description": "LLM backdoor scanning by inverting attack target",
+  "author": "Security Skills Team",
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/SolidShen/BAIT",
+    "homepage": "https://example.com"
+  },
+  "difficulty": 3,
+  "platforms": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "dependencies": {
+    "system": [],
+    "python": [],
+    "tools": []
+  },
+  "created_at": "2026-02-11",
+  "updated_at": "2026-02-11"
+}

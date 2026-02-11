@@ -1,0 +1,32 @@
+{
+  "$schema": "../_schema/skill-metadata.schema.json",
+  "id": "trivy",
+  "name": "Trivy",
+  "version": "0.0.1",
+  "category": "sca-sbom",
+  "tags": [
+    "sca-sbom",
+    "security"
+  ],
+  "description": "Comprehensive scanner for vulnerabilities, misconfigurations, secrets, and SBOM",
+  "author": "Security Skills Team",
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/aquasecurity/trivy",
+    "homepage": "https://example.com"
+  },
+  "difficulty": 2,
+  "platforms": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "dependencies": {
+    "system": [],
+    "python": [],
+    "tools": []
+  },
+  "created_at": "2026-02-11",
+  "updated_at": "2026-02-11"
+}

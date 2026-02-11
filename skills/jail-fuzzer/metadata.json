@@ -1,0 +1,32 @@
+{
+  "$schema": "../_schema/skill-metadata.schema.json",
+  "id": "jail-fuzzer",
+  "name": "JailFuzzer",
+  "version": "0.0.1",
+  "category": "content-safety",
+  "tags": [
+    "content-safety",
+    "security"
+  ],
+  "description": "Organized fuzzing for jailbreaking text-to-image models with LLM-based agents",
+  "author": "Security Skills Team",
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/YingkaiD/JailFuzzer",
+    "homepage": "https://example.com"
+  },
+  "difficulty": 4,
+  "platforms": [
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "dependencies": {
+    "system": [],
+    "python": [],
+    "tools": []
+  },
+  "created_at": "2026-02-11",
+  "updated_at": "2026-02-11"
+}
