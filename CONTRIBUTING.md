@@ -31,6 +31,32 @@ Edit the generated files:
 | `skills/my-tool/scripts/` | Add any helper scripts |
 | `skills/my-tool/examples/` | Add working examples |
 
+### Gold Standard
+
+### 1. skill Structure
+
+We follow a strict directory structure. **Please use [skills/nuclei](../skills/nuclei) as the Gold Standard reference.**
+
+A high-quality skill MUST include:
+1.  **`SKILL.md`**: The brain. detailed usage, workflows, and troubleshooting.
+2.  **`metadata.json`**: The passport. Strict dependencies and upstream info.
+3.  **`scripts/install.sh`**: **Crucial.** A robust, self-contained installer (see Nuclei's example).
+4.  **`prompts/`**: AI-ready prompts (e.g., `scan-basic.md`) to help agents use the tool effectively.
+5.  **`examples/`**: Real-world config files or usage examples.
+
+```bash
+skills/<skill-id>/
+├── SKILL.md              # 📄 REQUIRED: Comprehensive documentation
+├── metadata.json         # 📄 REQUIRED: Machine-readable metadata
+├── README.md             # 📄 REQUIRED: Human-readable entry point
+├── scripts/
+│   └── install.sh        # 🛠️ HIGHLY RECOMMENDED: Auto-installer script
+├── prompts/              # 🤖 HIGHLY RECOMMENDED: AI prompts (CoT, etc.)
+│   └── scan-basic.md
+└── examples/             # 📂 RECOMMENDED: Real-world usages
+    └── config.yaml
+```
+
 ### 4. Validate
 
 ```bash
