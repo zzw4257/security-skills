@@ -126,7 +126,7 @@ if isinstance(d['$field'], str) and not d['$field'].strip():
   # --- Rule 5: Required sections in SKILL.md body ---
   local required_sections=("## Overview" "## Prerequisites" "## Installation" "## Usage")
   local body
-  body=$(sed '1,/^---$/d' "$skill_md" | sed '1,/^---$/d')
+  body=$(sed '1,/^---$/d' "$skill_md")
   for section in "${required_sections[@]}"; do
     if echo "$body" | grep -qF "$section"; then
       log_ok "Section '${section}' found"
